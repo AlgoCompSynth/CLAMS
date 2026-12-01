@@ -4,6 +4,24 @@
 > fact, most of them were pretty steamed!" - Buck Borasky, Frontier
 > Programmer
 
+## Update 2026-12-01
+
+I am archiving this project until further notice. The main reason I
+developed this was to port
+[Chuck-in-the-Box](https://github.com/AlgoCompSynth/ChucK-in-the-Box)
+to Alpine Linux for more free RAM at run time. It turns out that
+there are enough things that I can't do on Alpine that I resigned
+myself to going with Debian.
+
+A few days ago I decided to test ChucK-in-the-Box on Diet Pi, a
+lightweight Debian for Raspberry Pis and other small computers. The
+setup is quite tricky, but it does work, and the free RAM available is
+much more than Pi OS Lite has.
+
+So I am releasing ChucK-in-the-Box today on Pi OS Lite and as soon as I
+get a chance to clean up / enhance the documentation, I'll post another
+release on Diet Pi.
+
 ## Update 2026-11-04
 
 I'm putting this project on hold for a little while. The reason:
